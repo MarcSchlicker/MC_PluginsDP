@@ -1,0 +1,18 @@
+name: warpplugin
+version: '1.0'
+main: de.mschlicker.warpPlugin.WarpPlugin
+api-version: '1.20' # oder 1.21
+commands:
+  setwarp:
+    description: Setzt einen Warp für 10 Emerald.
+    usage: /setwarp <Name>
+  warp:
+    description: Teleportiert dich zu einem gesetzten Warp.
+    usage: /warp <Name>
+  warplist:
+    description: Zeigt alle verfügbaren Warps an.
+    usage: /warplist
+permissions:
+  warpplugin.overwrite:
+    description: Erlaubt das Überschreiben existierender Warps.
+    default: op
